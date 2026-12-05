@@ -1,14 +1,15 @@
 # Pulsed High-B Magnetic Nozzle Detachment & Plume Collimation POC
 
-[![Status](https://img.shields.io/badge/Status-Simulated%20POC%20Complete-brightgreen)](#executive-summary--problem-statement)
+[![Release](https://img.shields.io/badge/Release-v1.1.0--poc-brightgreen)](#repository-contents)
+[![Status](https://img.shields.io/badge/Status-Simulated%20POC%20Complete-success)](#executive-summary--problem-statement)
 [![Domain](https://img.shields.io/badge/Domain-Electrodeless%20Plasma%20Propulsion-blue)](#executive-summary--problem-statement)
 [![Propellant](https://img.shields.io/badge/Primary%20Propellant-Xenon%20(Xe%2B)-purple)](#stage-4-si-scaling--propellant-selection-argon-vs-xenon)
 [![Solver](https://img.shields.io/badge/Simulation-1D%20Unit%20%26%202D%20Axisymmetric%20PIC-orange)](#stage-6-2d-axisymmetric-rz-xenon-pic-alignment--tangentiality)
 [![Platform](https://img.shields.io/badge/Runtime-Google%20Colab%20%2F%20Python-yellow)](#repository-contents)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](https://orcid.org/0009-0004-6913-096X)
-[![License](https://img.shields.io/badge/Copyright-2026%20Abhishek%20Singh-lightgrey)](#attribution--copyright)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](#attribution--copyright)
+[![Copyright](https://img.shields.io/badge/Copyright-2026%20Abhishek%20Singh-lightgrey)](#attribution--copyright)
 
-**Principal Investigator / Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013  
+**Principal Investigator / Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013   
 **ORCID:** https://orcid.org/0009-0004-6913-096X  
 **GitHub:** https://github.com/Abhishek1033ubuntu  
 **AI Collaborative Support:** Team Gemini AI Support
@@ -17,9 +18,9 @@
 
 ## Executive Summary & Problem Statement
 
-Electrodeless plasma thrusters avoid physical electrode erosion by accelerating plasma along a diverging magnetic nozzle. Under steady (continuous-wave) magnetic fields, however, plasma ions and electrons remain coupled to closed magnetic field lines via **frozen-in flux**, causing downstream plasma to curve back toward the thruster rather than detaching cleanly. Incomplete detachment introduces backward Lorentz drag, lowers net axial thrust, and risks plume impingement on spacecraft structures.
+Electrodeless plasma thrusters avoid physical electrode erosion by accelerating plasma along a diverging magnetic nozzle. Under continuous-wave magnetic fields, however, plasma remains coupled to closed magnetic field lines via **frozen-in flux**, causing downstream plasma to curve back along dipole loops rather than detaching cleanly. Incomplete detachment introduces backward Lorentz drag, lowers net axial thrust, and risks plume impingement on spacecraft surfaces.
 
-This repository documents a simulated **Proof-of-Concept (POC)** case study investigating **rapidly pulsed high-B magnetic nozzle detachment** paired with **synchronized B + E phase control**, **Xenon (Xe<sup>+</sup>) propellant selection**, **Sub-Atomic Materials Suite** screening, and **2D axisymmetric (r, z) kinetic particle-in-cell (PIC)** field alignment and measured tangentiality.
+This repository documents a simulated **Proof-of-Concept (POC)** case study investigating **rapidly pulsed high-B magnetic nozzle detachment** paired with **synchronized B + E phase timing**, **Xenon (Xe<sup>+</sup>) propellant selection**, **Sub-Atomic Materials Suite** screening, and **2D axisymmetric (r, z) kinetic particle-in-cell (PIC)** field alignment and measured tangentiality.
 
 * **Core Challenge:** Break frozen-in flux confinement via fast magnetic field collapse without sacrificing axial acceleration, inducing excessive switching transients, or suffering wide post-release radial divergence.
 * **Scope Boundary:** Research-grade simulation and materials-screening POC only (no physical hardware build or procurement bill of materials included in this POC).
@@ -70,8 +71,9 @@ Evaluated candidate materials across electromagnetic, structural, and dielectric
 ## Repository Contents
 
 * `README.md` — Case study overview, badges, iterative methodology, and mitigation results.
+* `CHANGELOG.md` — Release history including `v1.1.0-poc`.
 * `CITATION.cff` — Metadata citation file for Abhishek Singh and Team Gemini AI Support.
-* `References.md` — Intellectual property reference policy (references provided upon request).
+* `References.md` — International background references, active links, and IP policy.
 * `scripts/xenon_2d_pic_alignment_tangentiality.py` — Self-contained Google Colab Python script for the 2D axisymmetric Xenon PIC simulation and tangentiality sweep.
 
 ---
@@ -87,7 +89,7 @@ Evaluated candidate materials across electromagnetic, structural, and dielectric
 ## Attribution & Copyright
 
 Copyright (c) 2026 Abhishek Singh. All rights reserved.  
-Authored by **Abhishek Singh** (ORCID: https://orcid.org/0009-0004-6913-096X) with **Team Gemini AI Support** collaboration.
+Authored by **Abhishek Singh** (ORCID: https://orcid.org/0009-0004-6913-096X) with **Team Gemini AI Support** collaboration.---
 
 ---
 
