@@ -90,8 +90,8 @@ Evaluated candidate materials across electromagnetic, structural, and dielectric
 
 ## Attribution & Copyright
 
-Copyright (c) 2026 Abhishek Singh. All rights reserved.  
-Authored by **Abhishek Singh** (ORCID: https://orcid.org/0009-0004-6913-096X) with **Team Gemini AI Support** collaboration.---
+Copyright (c) 2026 Abhishek Singh. Licensed under the Apache License, Version 2.0 (`Apache-2.0`).  
+Authored by **Abhishek Singh** (ORCID: https://orcid.org/0009-0004-6913-096X) with **Team Gemini AI Support** collaboration.
 
 ---
 
