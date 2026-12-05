@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use or reference this proof-of-concept simulation study, please cite it using the metadata below."
 title: "Pulsed High-B Magnetic Nozzle Detachment & Plume Collimation POC (Xenon)"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-05"
 authors:
   - family-names: "Singh"
