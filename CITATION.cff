@@ -21,5 +21,5 @@ keywords:
   - pulsed-power
   - electrodeless-thruster
   - proof-of-concept
-license: "SEE LICENSE IN README.md"
+license: "Apache-2.0"
 notes: "Developed with Team Gemini AI Support collaboration as a simulated proof-of-concept study."
