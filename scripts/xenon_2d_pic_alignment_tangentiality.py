@@ -1,6 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
+# Release: v1.1.0-poc | Author: Abhishek Singh | AI Support: Team Gemini AI Support
 # 2D Axisymmetric (r, z) Xenon PIC Simulation: Pulsed High-B Magnetic Nozzle
 # with Field Alignment & Measured Tangentiality for Directed Thrust
 
