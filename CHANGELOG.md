@@ -12,5 +12,5 @@
 * **Electrodeless Architecture Decision:** Omitted charged focusing rings in favor of ring-free field alignment to preserve true electrodeless operation and avoid plasma electron Debye shielding, electron drain, and sputtering.
 * **Metadata & Attribution:** Updated `CITATION.cff` to `v1.1.0-poc` with attribution to Abhishek Singh and Team Gemini AI Support collaboration.
 
-## [1.0.0-poc] - 2026-12-05
+## [1.2.0] - 2026-12-05
 * Initial simulated POC release covering unit-basis detachment mapping, B&#770; + E&#770; phase timing, Argon vs. Xenon SI scaling, Xenon PRF/impulse-bit analysis, and Sub-Atomic Materials Suite candidate rankings.
