@@ -65,7 +65,7 @@ Evaluated candidate materials across electromagnetic, structural, and dielectric
 
 ## Additional Work Completed in This Study
 
-* **Soft-Min Beam Expansion Smoothing:** Replaced the hard diameter cap with a smooth log-sum-exp transition to remove derivative kinks in radial expansion and directionality curves.
+* **Soft-Min Beam Expansion Smoothing:** Replaced the hard diameter cap with a smooth log-sum-exp transition to remove derivative _inks in radial expansion and directionality curves.
 * **Flux-Consistent 2D Exit Diagnostics:** Reformulated 2D PIC exit thrust and jet power using mass-flow and per-ion axial projection (cos θ) to prevent unnormalized step-count inflation.
 * **Tangentiality vs. Linearity Sensitivity Sweep:** Quantified how azimuthal velocity (v<sub>θ</sub>) trades off against 3D axial linearity (cos θ<sub>3D</sub>) and centrifugal radial spread.
 
