@@ -8,7 +8,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](https://orcid.org/0009-0004-6913-096X)
 [![License](https://img.shields.io/badge/Copyright-2026%20Abhishek%20Singh-lightgrey)](#attribution--copyright)
 
-**Principal Investigator / Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013 
+**Principal Investigator / Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013  
 **ORCID:** https://orcid.org/0009-0004-6913-096X  
 **GitHub:** https://github.com/Abhishek1033ubuntu  
 **AI Collaborative Support:** Team Gemini AI Support
