@@ -1,6 +1,6 @@
 # Pulsed High-B Magnetic Nozzle Detachment & Plume Collimation POC
 
-[![Release](https://img.shields.io/badge/Release-v1.1.0--poc-brightgreen)](#repository-contents)
+[![Release](https://img.shields.io/badge/Release-v1.2.0--poc-brightgreen)](#repository-contents)
 [![Status](https://img.shields.io/badge/Status-Simulated%20POC%20Complete-success)](#executive-summary--problem-statement)
 [![Domain](https://img.shields.io/badge/Domain-Electrodeless%20Plasma%20Propulsion-blue)](#executive-summary--problem-statement)
 [![Propellant](https://img.shields.io/badge/Primary%20Propellant-Xenon%20(Xe%2B)-purple)](#stage-4-si-scaling--propellant-selection-argon-vs-xenon)
