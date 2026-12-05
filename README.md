@@ -9,7 +9,8 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](#attribution--copyright) 
 [![Copyright](https://img.shields.io/badge/Copyright-2026%20Abhishek%20Singh-lightgrey)](#attribution--copyright) 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](#attribution--copyright) 
-[![Team Gemini AI Support](https://img.shields.io/badge/Team%20Gemini%20AI-Collaborative%20Support-1A73E8?style=for-the-badge&logo=google&logoColor=white)](#attribution--copyright)  
+[![Team Gemini AI Support](https://img.shields.io/badge/Team%20Gemini%20AI-Collaborative%20Support-1A73E8?style=for-the-badge&logo=google&logoColor=white)](#attribution--copyright) 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24859908-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24859908)  
 
 **Principal Investigator / Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013   
 **ORCID:** https://orcid.org/0009-0004-6913-096X  
