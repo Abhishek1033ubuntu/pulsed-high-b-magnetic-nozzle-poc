@@ -7,8 +7,8 @@
 [![Solver](https://img.shields.io/badge/Simulation-1D%20Unit%20%26%202D%20Axisymmetric%20PIC-orange)](#stage-6-2d-axisymmetric-rz-xenon-pic-alignment--tangentiality)
 [![Platform](https://img.shields.io/badge/Runtime-Google%20Colab%20%2F%20Python-yellow)](#repository-contents)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](#attribution--copyright) 
-[![Team Gemini AI Support](https://img.shields.io/badge/Team%20Gemini%20AI-Collaborative%20Support-1A73E8?style=for-the-badge&logo=google&logoColor=white)](#attribution--copyright) 
 [![Copyright](https://img.shields.io/badge/Copyright-2026%20Abhishek%20Singh-lightgrey)](#attribution--copyright)
+[![Team Gemini AI Support](https://img.shields.io/badge/Team%20Gemini%20AI-Collaborative%20Support-1A73E8?style=for-the-badge&logo=google&logoColor=white)](#attribution--copyright)  
 
 **Principal Investigator / Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013   
 **ORCID:** https://orcid.org/0009-0004-6913-096X  
