@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.1.0-poc] - 2026-12-05
+## [1.2.0] - 2026-12-05
 
 ### Added
 * **2D Axisymmetric (r, z) Xenon PIC Alignment & Tangentiality Script (`scripts/xenon_2d_pic_alignment_tangentiality.py`):** Added 2D Boris-pusher ion simulation for Xenon (Xe<sup>+</sup>) with early axial E<sub>z</sub> acceleration, low radial kick (B<sub>r</sub> factor 0.10), programmed magnetic collapse at z<sub>sw</sub> = 6.8 cm, and azimuthal swirl gain sweep (0.00, 0.35, 0.70).
