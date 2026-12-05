@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use or reference this proof-of-concept simulation study, please cite it using the metadata below."
 title: "Pulsed High-B Magnetic Nozzle Detachment & Plume Collimation POC (Xenon)"
-version: "1.0.0-poc"
+version: "1.1.0-poc"
 date-released: "2026-12-05"
 authors:
   - family-names: "Singh"
@@ -11,13 +11,15 @@ contact:
   - name: "Abhishek Singh"
     email: "abhishek1033@gmail.com"
 repository-code: "https://github.com/Abhishek1033ubuntu/pulsed-high-b-magnetic-nozzle-poc"
-abstract: "Proof-of-concept simulation and materials-screening study on pulsed high-B magnetic nozzle plasma detachment, synchronized B+E timing, Xenon SI/PRF scaling, and 2D axisymmetric PIC field alignment with measured tangentiality."
+abstract: "Proof-of-concept simulation and materials-screening study on pulsed high-B magnetic nozzle plasma detachment, synchronized B+E timing, Xenon (Xe+) SI/PRF scaling, Sub-Atomic Materials Suite rankings, and 2D axisymmetric PIC field alignment with measured tangentiality."
 keywords:
-  - magnetic nozzle
-  - plasma detachment
-  - pulsed high-B
-  - xenon propulsion
+  - magnetic-nozzle
+  - plasma-propulsion
+  - plasma-detachment
+  - xenon-propulsion
   - particle-in-cell
-  - proof of concept
+  - pulsed-power
+  - electrodeless-thruster
+  - proof-of-concept
 license: "SEE LICENSE IN README.md"
 notes: "Developed with Team Gemini AI Support collaboration as a simulated proof-of-concept study."
