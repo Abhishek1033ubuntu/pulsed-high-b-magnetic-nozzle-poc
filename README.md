@@ -8,7 +8,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)](https://orcid.org/0009-0004-6913-096X)
 [![License](https://img.shields.io/badge/Copyright-2026%20Abhishek%20Singh-lightgrey)](#attribution--copyright)
 
-**Principal Investigator / Lead Author:** Abhishek Singh  
+**Principal Investigator / Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013 
 **ORCID:** https://orcid.org/0009-0004-6913-096X  
 **GitHub:** https://github.com/Abhishek1033ubuntu  
 **AI Collaborative Support:** Team Gemini AI Support
@@ -76,7 +76,24 @@ Evaluated candidate materials across electromagnetic, structural, and dielectric
 
 ---
 
+## References & Technical Links
+
+* **International Literature & Active Links:** See [References.md](References.md) for peer-reviewed and archival references on magnetic nozzle acceleration, frozen-in flux detachment, Larmor demagnetization, and plume expansion.
+* **Author ORCID:** https://orcid.org/0009-0004-6913-096X
+* **GitHub Profile:** https://github.com/Abhishek1033ubuntu
+
+---
+
 ## Attribution & Copyright
 
 Copyright (c) 2026 Abhishek Singh. All rights reserved.  
 Authored by **Abhishek Singh** (ORCID: https://orcid.org/0009-0004-6913-096X) with **Team Gemini AI Support** collaboration.
+
+---
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
